@@ -9,3 +9,6 @@ Future updates to strings will involve updating all translated language files us
 During translation, it is a good idea to run WSA System Control with the translated language to see the end result. As long as the translated file is properly named and placed in the locales folder, it should automatically display in that language.
 
 Text enclosed in `{}` brackets are variables which should be left the way they are and not be translated.
+
+## Microsoft Store page
+Along with the program itself, I also aim to provide localized MS Store pages in the languages which the program is available. Include a comment with your PR with translated versions of the strings provided in [this document](https://ahnafmahmud.com/apps/WSASystemControl/StoreTranslations.pdf).
