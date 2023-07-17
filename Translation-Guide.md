@@ -11,4 +11,4 @@ During translation, it is a good idea to run WSA System Control with the transla
 Text enclosed in `{}` brackets are variables which should be left the way they are and not be translated.
 
 ## Microsoft Store page
-Along with the program itself, I also aim to provide localized MS Store pages in the languages which the program is available. In your PC, include a comment with translated versions of the strings provided in [this document](https://ahnafmahmud.com/apps/WSASystemControl/StoreTranslations.pdf).
+Along with the program itself, I also aim to provide localized MS Store pages in the languages which the program is available. In your PR, include a comment with translated versions of the strings provided in [this document](https://ahnafmahmud.com/apps/WSASystemControl/StoreTranslations.pdf).
