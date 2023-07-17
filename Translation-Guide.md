@@ -6,7 +6,7 @@ If you want to translate WSA System Control to a language which is not yet suppo
 
 Future updates to strings will involve updating all translated language files using Google Translate or some other machine translation service. As you may know, these services are not always accurate, so if you see any inaccuracies, please make a pull request!
 
-During translation, it is a good idea to run WSA System Control with the translated language to see the end result. As long as the translated file is properly named and placed in the locales folder, it should automatically display in that language.
+During translation, it is a good idea to run WSA System Control with the translated language to see the end result. As long as the translated file is properly named and placed in the `WSA System Control/Resources` folder, it should automatically display in that language.
 
 Text enclosed in `{}` brackets are variables which should be left the way they are and not be translated.
 
