@@ -17,12 +17,12 @@ DISCLAIMER: This project is not affiliated with Microsoft or Google in any way.
 
 **FEATURES LIST**
 
-Monitor Windows Subsystem for Android status and turn WSA on/off from the system tray
+* Monitor Windows Subsystem for Android status and turn WSA on/off from the system tray
 
-Launch commonly used apps such as the WSA Settings app, Android Settings app and the Files app
+* Launch commonly used apps such as the WSA Settings app, Android Settings app and the Files app
 
 **OTHER SYSTEM REQUIREMENTS**
 
-Windows Subsystem for Android running Android 13
+* Windows Subsystem for Android running Android 13
 
-Latest version of WSA
+* Latest version of WSA
