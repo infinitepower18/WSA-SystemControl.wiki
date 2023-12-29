@@ -6,7 +6,7 @@ Monitor WSA status and turn WSA on/off from the system tray
 
 **DESCRIPTION**
 
-A simple tasktray application that allows you to monitor the status of Windows Subsystem for 
+A simple system tray application that allows you to monitor the status of Windows Subsystem for 
 Android as well as start/stop the subsystem. You can also launch the WSA Settings app, the Android 
 Settings app and the Files app via the right click menu.
 
